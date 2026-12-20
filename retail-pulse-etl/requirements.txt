@@ -1,0 +1,12 @@
+# Runtime
+pandas>=2.2,<3
+pydantic>=2.6,<3
+duckdb>=1.0,<2
+APScheduler>=3.10,<4
+streamlit>=1.50
+plotly>=5.20
+python-dotenv>=1.0
+
+# Dev / QA
+pytest>=8.0
+ruff>=0.5

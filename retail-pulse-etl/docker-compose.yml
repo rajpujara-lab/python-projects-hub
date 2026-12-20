@@ -1,0 +1,44 @@
+services:
+  # One-shot job: generate sample data if missing, then run the pipeline once
+  etl:
+    build: .
+    image: retail-pulse-etl:latest
+    command: ["python", "-m", "src.pipeline", "--generate-sample-data"]
+    environment:
+      RETAIL_PULSE_DATA_DIR: /app/data
+      RETAIL_PULSE_LOG_LEVEL: ${RETAIL_PULSE_LOG_LEVEL:-INFO}
+      RETAIL_PULSE_EXCHANGE_API_URL: ${RETAIL_PULSE_EXCHANGE_API_URL:-}
+    volumes:
+      - ./data:/app/data
+    restart: "no"
+
+  # Streamlit dashboard on http://localhost:8501 (starts after the first ETL run succeeds)
+  dashboard:
+    image: retail-pulse-etl:latest
+    depends_on:
+      etl:
+        condition: service_completed_successfully
+    ports:
+      - "8501:8501"
+    environment:
+      RETAIL_PULSE_DATA_DIR: /app/data
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
+
+  # Optional recurring runs:  docker compose --profile scheduler up -d
+  scheduler:
+    image: retail-pulse-etl:latest
+    profiles: ["scheduler"]
+    depends_on:
+      etl:
+        condition: service_completed_successfully
+    command: ["python", "-m", "src.pipeline", "--schedule"]
+    environment:
+      RETAIL_PULSE_DATA_DIR: /app/data
+      RETAIL_PULSE_SCHEDULE_CRON: ${RETAIL_PULSE_SCHEDULE_CRON:-0 2 * * *}
+      RETAIL_PULSE_LOG_LEVEL: ${RETAIL_PULSE_LOG_LEVEL:-INFO}
+      RETAIL_PULSE_EXCHANGE_API_URL: ${RETAIL_PULSE_EXCHANGE_API_URL:-}
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
