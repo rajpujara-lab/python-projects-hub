@@ -1,0 +1,79 @@
+name: po-approval-desk
+
+# docker compose -f infra/docker-compose.yml up --build
+#   Web UI      http://localhost:5100
+#   REST API    http://localhost:5200   (OpenAPI: /openapi/v1.json)
+#   Mail viewer http://localhost:8025   (every notification email lands here)
+
+x-common-env: &common-env
+  Database__Provider: Postgres
+  ConnectionStrings__Default: Host=postgres;Port=5432;Database=podesk;Username=podesk;Password=podesk
+  Email__Mode: smtp
+  Email__Host: mailpit
+  Email__Port: "1025"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: podesk
+      POSTGRES_USER: podesk
+      POSTGRES_PASSWORD: podesk
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U podesk -d podesk"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  mailpit:
+    image: axllent/mailpit:latest
+    ports:
+      - "8025:8025"
+      - "1025:1025"
+
+  api:
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile.api
+    environment:
+      <<: *common-env
+      Jwt__Key: ${JWT_KEY:-change-me-in-real-deployments-use-a-long-random-secret}
+      Seed__Demo: "true"
+      Cors__Origins__0: http://localhost:5100
+    ports:
+      - "5200:5200"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  workers:
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile.workers
+    environment:
+      <<: *common-env
+      Workers__SlaIntervalSeconds: "60"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      api:
+        condition: service_started
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile.web
+    environment:
+      Api__BaseUrl: http://localhost:5200
+    ports:
+      - "5100:5100"
+    depends_on:
+      - api
+
+volumes:
+  pgdata:
