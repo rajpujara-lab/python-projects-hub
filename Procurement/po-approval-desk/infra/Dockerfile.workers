@@ -1,0 +1,11 @@
+# Build context: the po-approval-desk root (see docker-compose.yml)
+FROM mcr.microsoft.com/dotnet/sdk:9.0 AS build
+WORKDIR /src
+COPY packages ./packages
+COPY workers ./workers
+RUN dotnet publish workers/PoDesk.Workers.csproj -c Release -o /out
+
+FROM mcr.microsoft.com/dotnet/runtime:9.0
+WORKDIR /app
+COPY --from=build /out .
+ENTRYPOINT ["dotnet", "PoDesk.Workers.dll"]

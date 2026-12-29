@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:jalvidyut;MODE=PostgreSQL;DB_CLOSE_DELAY=-1;DATABASE_TO_LOWER=TRUE
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+  flyway:
+    enabled: false
+
+jwt:
+  secret: test-only-secret-value-at-least-32-characters-long
+  issuer: jalvidyut-grid-ops
+  audience: jalvidyut-api
+  expiration-minutes: 30
+

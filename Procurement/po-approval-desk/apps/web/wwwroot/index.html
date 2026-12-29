@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PO Approval Desk</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232457d6'/%3E%3Cpath d='M9 17l5 5 9-11' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/app.css">
+  <script src="/config.js"></script>
+</head>
+<body class="anon">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <button type="button" id="menu" class="icon-btn" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button>
+    <a class="brand" href="#/"><span class="logo" aria-hidden="true">✔</span> PO Approval Desk</a>
+    <div class="spacer"></div>
+    <div id="bell" class="bell"></div>
+    <div id="userbox" class="userbox"></div>
+  </header>
+  <div class="layout">
+    <nav id="nav" aria-label="Main navigation"></nav>
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <div id="toasts" aria-live="polite"></div>
+  <noscript><p style="padding:2rem">This application requires JavaScript.</p></noscript>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
