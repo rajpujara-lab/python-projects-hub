@@ -1,0 +1,7 @@
+source,record_key,error_reason,raw_record
+products,item:1,product_id: Field required,"{""product_id"": """", ""name"": ""No id"", ""category"": ""Sports"", ""unit_cost"": 5}"
+products,P9003,"updated_at: Input should be a valid datetime or date, invalid character in year","{""product_id"": ""P9003"", ""name"": ""Premium Headphones"", ""category"": ""Electronics"", ""brand"": ""Voltix"", ""list_price_usd"": 48.07, ""unit_cost"": 31.08, ""is_active"": true, ""updated_at"": ""not-a-timestamp""}"
+products,P9001,name: Field required,"{""product_id"": ""P9001"", ""name"": ""  "", ""category"": ""Sports"", ""brand"": ""Stride"", ""list_price_usd"": 18.4, ""unit_cost"": 7.86, ""is_active"": true, ""updated_at"": ""2025-01-01T00:00:00""}"
+products,P9002,unit_cost: Input should be greater than or equal to 0,"{""product_id"": ""P9002"", ""name"": ""Pro Lip Balm"", ""category"": ""Beauty"", ""brand"": ""Petal"", ""list_price_usd"": 305.45, ""unit_cost"": -4.0, ""is_active"": true, ""updated_at"": ""2026-10-28T00:00:00""}"
+products,P0002,superseded by a newer product record,"{""product_id"": ""P0002"", ""name"": ""STALE NAME"", ""category"": ""Apparel"", ""brand"": ""Northwind"", ""unit_cost"": 16.11, ""is_active"": true, ""updated_at"": ""2000-01-01 00:00:00""}"
+products,P0001,superseded by a newer product record,"{""product_id"": ""P0001"", ""name"": ""Smart Toaster"", ""category"": ""Home & Kitchen"", ""brand"": ""Hearth"", ""unit_cost"": 110.74, ""is_active"": true, ""updated_at"": ""2026-10-02 00:00:00""}"

@@ -1,0 +1,461 @@
+{
+  "generated_at": "2026-12-20T14:05:26.975216+00:00",
+  "products": [
+    {
+      "product_id": "",
+      "name": "No id",
+      "category": "Sports",
+      "unit_cost": 5
+    },
+    {
+      "product_id": "P0012",
+      "name": "Classic Sneakers",
+      "category": "Apparel",
+      "brand": "Urbanic",
+      "list_price_usd": 165.26,
+      "unit_cost": 108.53,
+      "is_active": true,
+      "updated_at": "2026-10-08T00:00:00"
+    },
+    {
+      "product_id": "P0040",
+      "name": "Ultra Webcam",
+      "category": "Electronics",
+      "brand": "Voltix",
+      "list_price_usd": 163.15,
+      "unit_cost": 110.15,
+      "is_active": true,
+      "updated_at": "2026-12-09T00:00:00"
+    },
+    {
+      "product_id": "P0009",
+      "name": "Compact Moisturizer",
+      "category": "Beauty",
+      "brand": "Glow",
+      "list_price_usd": 71.76,
+      "unit_cost": 31.82,
+      "is_active": true,
+      "updated_at": "2026-12-01T00:00:00"
+    },
+    {
+      "product_id": "P9003",
+      "name": "Premium Headphones",
+      "category": "Electronics",
+      "brand": "Voltix",
+      "list_price_usd": 48.07,
+      "unit_cost": 31.08,
+      "is_active": true,
+      "updated_at": "not-a-timestamp"
+    },
+    {
+      "product_id": "P0015",
+      "name": "Classic Headphones",
+      "category": "Electronics",
+      "brand": "Aurora",
+      "list_price_usd": 207.73,
+      "unit_cost": 83.82,
+      "is_active": true,
+      "updated_at": "2026-10-17T00:00:00"
+    },
+    {
+      "product_id": "P0003",
+      "name": "Eco Skipping Rope",
+      "category": "Sports",
+      "brand": "Stride",
+      "list_price_usd": 18.4,
+      "unit_cost": 7.86,
+      "is_active": true,
+      "updated_at": "2026-12-10T00:00:00"
+    },
+    {
+      "product_id": "P0034",
+      "name": "Pro Lip Balm",
+      "category": "Beauty",
+      "brand": "Lumen",
+      "list_price_usd": 361.76,
+      "unit_cost": 251.37,
+      "is_active": true,
+      "updated_at": "2026-10-13T00:00:00"
+    },
+    {
+      "product_id": "P0031",
+      "name": "Eco Cookware Set",
+      "category": "Home & Kitchen",
+      "brand": "Casa",
+      "list_price_usd": 105.47,
+      "unit_cost": 42.09,
+      "is_active": true,
+      "updated_at": "2026-10-12T00:00:00"
+    },
+    {
+      "product_id": "P9001",
+      "name": "  ",
+      "category": "Sports",
+      "brand": "Stride",
+      "list_price_usd": 18.4,
+      "unit_cost": 7.86,
+      "is_active": true,
+      "updated_at": "2025-01-01T00:00:00"
+    },
+    {
+      "product_id": "P0039",
+      "name": "Compact Shampoo",
+      "category": "Beauty",
+      "brand": "Lumen",
+      "list_price_usd": 229.57,
+      "unit_cost": 134.16,
+      "is_active": true,
+      "updated_at": "2026-11-07T00:00:00"
+    },
+    {
+      "product_id": "P0030",
+      "name": "Classic Headphones",
+      "category": "Electronics",
+      "brand": "Voltix",
+      "list_price_usd": 271.96,
+      "unit_cost": 164.5,
+      "is_active": true,
+      "updated_at": "2026-11-27T00:00:00"
+    },
+    {
+      "product_id": "P0029",
+      "name": "Classic Lip Balm",
+      "category": "Beauty",
+      "brand": "Petal",
+      "list_price_usd": 82.64,
+      "unit_cost": 41.18,
+      "is_active": true,
+      "updated_at": "2026-12-04T00:00:00"
+    },
+    {
+      "product_id": "P0018",
+      "name": "Premium Dumbbells",
+      "category": "Sports",
+      "brand": "Stride",
+      "list_price_usd": 51.73,
+      "unit_cost": 18.16,
+      "is_active": true,
+      "updated_at": "2026-11-07T00:00:00"
+    },
+    {
+      "product_id": "P0010",
+      "name": "Pro Keyboard",
+      "category": "Electronics",
+      "brand": "Nimbus",
+      "list_price_usd": 246.78,
+      "unit_cost": 107.52,
+      "is_active": true,
+      "updated_at": "2026-11-06T00:00:00"
+    },
+    {
+      "product_id": "P0032",
+      "name": "Classic Backpack",
+      "category": "Apparel",
+      "brand": "Urbanic",
+      "list_price_usd": 105.92,
+      "unit_cost": 40.7,
+      "is_active": true,
+      "updated_at": "2026-10-02T00:00:00"
+    },
+    {
+      "product_id": "P0028",
+      "name": "Pro Skipping Rope",
+      "category": "Sports",
+      "brand": "Orbit",
+      "list_price_usd": 91.98,
+      "unit_cost": 47.41,
+      "is_active": true,
+      "updated_at": "2026-10-19T00:00:00"
+    },
+    {
+      "product_id": "P0002",
+      "name": "Premium Jacket",
+      "category": "Apparel",
+      "brand": "Northwind",
+      "list_price_usd": 42.08,
+      "unit_cost": 16.11,
+      "is_active": true,
+      "updated_at": "2026-09-24T00:00:00"
+    },
+    {
+      "product_id": "P0005",
+      "name": "Premium Headphones",
+      "category": "Electronics",
+      "brand": "Voltix",
+      "list_price_usd": 48.07,
+      "unit_cost": 31.08,
+      "is_active": true,
+      "updated_at": "2026-12-05T00:00:00"
+    },
+    {
+      "product_id": "P0004",
+      "name": "Pro Lip Balm",
+      "category": "Beauty",
+      "brand": "Petal",
+      "list_price_usd": 305.45,
+      "unit_cost": 136.61,
+      "is_active": true,
+      "updated_at": "2026-10-28T00:00:00"
+    },
+    {
+      "product_id": "P0036",
+      "name": "Smart Toaster",
+      "category": "Home & Kitchen",
+      "brand": "Hearth",
+      "list_price_usd": 296.41,
+      "unit_cost": 108.95,
+      "is_active": true,
+      "updated_at": "2026-10-04T00:00:00"
+    },
+    {
+      "product_id": "P9002",
+      "name": "Pro Lip Balm",
+      "category": "Beauty",
+      "brand": "Petal",
+      "list_price_usd": 305.45,
+      "unit_cost": -4.0,
+      "is_active": true,
+      "updated_at": "2026-10-28T00:00:00"
+    },
+    {
+      "product_id": "P0011",
+      "name": "Eco Toaster",
+      "category": "Home & Kitchen",
+      "brand": "Hearth",
+      "list_price_usd": 395.89,
+      "unit_cost": 170.3,
+      "is_active": false,
+      "updated_at": "2026-10-31T00:00:00"
+    },
+    {
+      "product_id": "P0021",
+      "name": "Compact Lamp",
+      "category": "Home & Kitchen",
+      "brand": "Hearth",
+      "list_price_usd": 368.05,
+      "unit_cost": 143.23,
+      "is_active": true,
+      "updated_at": "2026-11-01T00:00:00"
+    },
+    {
+      "product_id": "P0019",
+      "name": "Pro Perfume",
+      "category": "Beauty",
+      "brand": "Lumen",
+      "list_price_usd": 388.98,
+      "unit_cost": 254.66,
+      "is_active": true,
+      "updated_at": "2026-10-07T00:00:00"
+    },
+    {
+      "product_id": "P0026",
+      "name": "Eco Cookware Set",
+      "category": "Home & Kitchen",
+      "brand": "Hearth",
+      "list_price_usd": 140.53,
+      "unit_cost": 49.54,
+      "is_active": true,
+      "updated_at": "2026-12-03T00:00:00"
+    },
+    {
+      "product_id": "P0024",
+      "name": "Premium Moisturizer",
+      "category": "Beauty",
+      "brand": "Glow",
+      "list_price_usd": 214.85,
+      "unit_cost": 131.99,
+      "is_active": true,
+      "updated_at": "2026-11-01T00:00:00"
+    },
+    {
+      "product_id": "P0033",
+      "name": "Classic Dumbbells",
+      "category": "Sports",
+      "brand": "Peak",
+      "list_price_usd": 335.72,
+      "unit_cost": 165.26,
+      "is_active": true,
+      "updated_at": "2026-10-20T00:00:00"
+    },
+    {
+      "product_id": "P0017",
+      "name": "Smart Jacket",
+      "category": "Apparel",
+      "brand": "Urbanic",
+      "list_price_usd": 345.43,
+      "unit_cost": 227.87,
+      "is_active": true,
+      "updated_at": "2026-10-28T00:00:00"
+    },
+    {
+      "product_id": "P0001",
+      "name": "Smart Toaster",
+      "category": "Home & Kitchen",
+      "brand": "Hearth",
+      "list_price_usd": 258.66,
+      "unit_cost": 110.74,
+      "is_active": true,
+      "updated_at": "2026-10-02T00:00:00"
+    },
+    {
+      "product_id": "P0007",
+      "name": "Compact Jeans",
+      "category": "Apparel",
+      "brand": "Northwind",
+      "list_price_usd": 355.1,
+      "unit_cost": 211.85,
+      "is_active": false,
+      "updated_at": "2026-11-11T00:00:00"
+    },
+    {
+      "product_id": "P0038",
+      "name": "Eco Skipping Rope",
+      "category": "Sports",
+      "brand": "Orbit",
+      "list_price_usd": 166.28,
+      "unit_cost": 60.51,
+      "is_active": true,
+      "updated_at": "2026-09-27T00:00:00"
+    },
+    {
+      "product_id": "P0022",
+      "name": "Eco Jeans",
+      "category": "Apparel",
+      "brand": "Northwind",
+      "list_price_usd": 101.87,
+      "unit_cost": 38.71,
+      "is_active": true,
+      "updated_at": "2026-12-02T00:00:00"
+    },
+    {
+      "product_id": "P0025",
+      "name": "Compact Webcam",
+      "category": "Electronics",
+      "brand": "Nimbus",
+      "list_price_usd": 164.4,
+      "unit_cost": 83.52,
+      "is_active": true,
+      "updated_at": "2026-12-02T00:00:00"
+    },
+    {
+      "product_id": "P0006",
+      "name": "Classic Lamp",
+      "category": "Home & Kitchen",
+      "brand": "Hearth",
+      "list_price_usd": 294.05,
+      "unit_cost": 159.73,
+      "is_active": true,
+      "updated_at": "2026-09-22T00:00:00"
+    },
+    {
+      "product_id": "P0008",
+      "name": "Classic Dumbbells",
+      "category": "Sports",
+      "brand": "Peak",
+      "list_price_usd": 311.04,
+      "unit_cost": 150.25,
+      "is_active": true,
+      "updated_at": "2026-10-25T00:00:00"
+    },
+    {
+      "product_id": "P0013",
+      "name": "Essential Dumbbells",
+      "category": "Sports",
+      "brand": "Stride",
+      "list_price_usd": 163.09,
+      "unit_cost": 65.05,
+      "is_active": true,
+      "updated_at": "2026-10-03T00:00:00"
+    },
+    {
+      "product_id": "P0020",
+      "name": "Pro Charger",
+      "category": "Electronics",
+      "brand": "Aurora",
+      "list_price_usd": 246.72,
+      "unit_cost": 132.93,
+      "is_active": true,
+      "updated_at": "2026-10-04T00:00:00"
+    },
+    {
+      "product_id": "P0037",
+      "name": "Classic Sneakers",
+      "category": "Apparel",
+      "brand": "Northwind",
+      "list_price_usd": 69.71,
+      "unit_cost": 38.92,
+      "is_active": true,
+      "updated_at": "2026-11-10T00:00:00"
+    },
+    {
+      "product_id": "P0014",
+      "name": "Premium Perfume",
+      "category": "Beauty",
+      "brand": "Petal",
+      "list_price_usd": 110.99,
+      "unit_cost": 52.91,
+      "is_active": true,
+      "updated_at": "2026-11-23T00:00:00"
+    },
+    {
+      "product_id": "P0001",
+      "name": "Smart Toaster v2",
+      "category": "Home & Kitchen",
+      "brand": "Hearth",
+      "list_price_usd": 258.66,
+      "unit_cost": 110.74,
+      "is_active": true,
+      "updated_at": "2099-01-01T00:00:00"
+    },
+    {
+      "product_id": "P0016",
+      "name": "Premium Lamp",
+      "category": "Home & Kitchen",
+      "brand": "Brewline",
+      "list_price_usd": 241.79,
+      "unit_cost": 168.92,
+      "is_active": true,
+      "updated_at": "2026-10-01T00:00:00"
+    },
+    {
+      "product_id": "P0023",
+      "name": "Pro Dumbbells",
+      "category": "Sports",
+      "brand": "Orbit",
+      "list_price_usd": 391.37,
+      "unit_cost": 202.08,
+      "is_active": true,
+      "updated_at": "2026-11-07T00:00:00"
+    },
+    {
+      "product_id": "P0027",
+      "name": "Smart Hoodie",
+      "category": "Apparel",
+      "brand": "Northwind",
+      "list_price_usd": 97.75,
+      "unit_cost": 51.8,
+      "is_active": true,
+      "updated_at": "2026-10-09T00:00:00"
+    },
+    {
+      "product_id": "P0035",
+      "name": "Essential Speaker",
+      "category": "Electronics",
+      "brand": "Aurora",
+      "list_price_usd": 119.82,
+      "unit_cost": 54.38,
+      "is_active": true,
+      "updated_at": "2026-09-27T00:00:00"
+    },
+    {
+      "product_id": "P0002",
+      "name": "STALE NAME",
+      "category": "Apparel",
+      "brand": "Northwind",
+      "list_price_usd": 42.08,
+      "unit_cost": 16.11,
+      "is_active": true,
+      "updated_at": "2000-01-01T00:00:00"
+    }
+  ]
+}

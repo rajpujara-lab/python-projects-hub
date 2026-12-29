@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: jalvidyut-grid-ops
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/jalvidyut}
+    username: ${DATABASE_USERNAME:}
+    password: ${DATABASE_PASSWORD:}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  flyway:
+    enabled: true
+
+jwt:
+  secret: ${JWT_SECRET:}
+  issuer: jalvidyut-grid-ops
+  audience: jalvidyut-api
+  expiration-minutes: 30
+
+server:
+  port: 8080
+
