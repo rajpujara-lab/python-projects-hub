@@ -1,0 +1,30 @@
+package com.campusmesh.identity;
+
+import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+import java.util.UUID;
+
+@Entity
+@Table(name = "permissions")
+public class Permission {
+    @Id
+    private UUID id;
+    @Column(nullable = false, length = 100)
+    private String resource;
+    @Column(nullable = false, length = 100)
+    private String action;
+
+    protected Permission() {}
+
+    public Permission(UUID id, String resource, String action) {
+        this.id = id;
+        this.resource = resource;
+        this.action = action;
+    }
+
+    public UUID getId() { return id; }
+    public String key() { return resource + ":" + action; }
+}
+

@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: campus-mesh-erp
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/campusmesh}
+    username: ${DATABASE_USERNAME:}
+    password: ${DATABASE_PASSWORD:}
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  flyway:
+    enabled: true
+
+jwt:
+  secret: ${JWT_SECRET:}
+  issuer: campus-mesh-erp
+  audience: campus-mesh-api
+  expiration-minutes: 30
+
+server:
+  port: 8080
+

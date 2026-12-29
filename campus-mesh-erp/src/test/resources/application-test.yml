@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:campusmesh;MODE=PostgreSQL;DB_CLOSE_DELAY=-1;DATABASE_TO_LOWER=TRUE
+    username: sa
+    password:
+  data:
+    redis:
+      host: localhost
+      port: 6379
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+  flyway:
+    enabled: false
+
+jwt:
+  secret: test-only-secret-value-at-least-32-characters-long
+  issuer: campus-mesh-erp
+  audience: campus-mesh-api
+  expiration-minutes: 30
+
