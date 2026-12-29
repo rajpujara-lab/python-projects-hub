@@ -3,5 +3,7 @@ target/
 .vscode/
 *.iml
 .mvn/timing.properties
+.mvn/apache-maven-*/
+.mvn/wrapper/maven-wrapper.jar
 .env
 
